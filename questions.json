@@ -1,0 +1,77 @@
+{
+  "général": [
+    {
+      "question": "Quelle est la couleur du ciel par temps clair ?",
+      "option": ["Bleu", "Vert", "Rouge", "Jaune"],
+      "correct_answer": "Bleu"
+    },
+    {
+      "question": "Combien de jours dans une semaine ?",
+      "option": ["5", "6", "7", "8"],
+      "correct_answer": "7"
+    },
+    {
+      "question": "Combien de continents y a-t-il sur Terre ?",
+      "option": ["5", "6", "7", "8"],
+      "correct_answer": "7"
+    }
+  ],
+  "géographie": [
+    {
+      "question": "Quelle est la capitale de la France ?",
+      "option": ["Paris", "Lyon", "Marseille", "Nice"],
+      "correct_answer": "Paris"
+    },
+    {
+      "question": "Quelle est la plus grande mer du monde ?",
+      "option": ["Méditerranée", "Caraïbes", "Philippine", "Corail"],
+      "correct_answer": "Philippine"
+    },
+    {
+      "question": "Quel pays a la plus grande superficie ?",
+      "option": ["Canada", "Russie", "Chine", "États-Unis"],
+      "correct_answer": "Russie"
+    }
+  ],
+  "science": [
+    {
+      "question": "Quel est l’élément chimique de symbole O ?",
+      "option": ["Oxygène", "Or", "Osmium", "Oxalate"],
+      "correct_answer": "Oxygène"
+    },
+    {
+      "question": "Quelle planète est la plus proche du Soleil ?",
+      "option": ["Mercure", "Vénus", "Mars", "Jupiter"],
+      "correct_answer": "Mercure"
+    },
+    {
+      "question": "Quelle est la vitesse de la lumière approximative ?",
+      "option": ["300 000 km/s", "150 000 km/s", "1 000 km/s", "30 000 km/s"],
+      "correct_answer": "300 000 km/s"
+    }
+  ],
+  "histoire": [
+    {
+      "question": "Qui a découvert l’Amérique en 1492 ?",
+      "option": ["Christophe Colomb", "Vasco de Gama", "Marco Polo", "Magellan"],
+      "correct_answer": "Christophe Colomb"
+    },
+    {
+      "question": "En quelle année la Révolution française a-t-elle commencé ?",
+      "option": ["1789", "1776", "1804", "1799"],
+      "correct_answer": "1789"
+    },
+    {
+      "question": "Qui était le premier président des États-Unis ?",
+      "option": ["George Washington", "Abraham Lincoln", "Thomas Jefferson", "John Adams"],
+      "correct_answer": "George Washington"
+    }
+  ],
+  "personnalisé": [
+    {
+      "question": "Ta propre question ici",
+      "option": ["Option1", "Option2", "Option3", "Option4"],
+      "correct_answer": "Option1"
+    }
+  ]
+}
