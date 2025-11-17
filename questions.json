@@ -1,77 +1,367 @@
 {
-  "général": [
-    {
-      "question": "Quelle est la couleur du ciel par temps clair ?",
-      "option": ["Bleu", "Vert", "Rouge", "Jaune"],
-      "correct_answer": "Bleu"
-    },
-    {
-      "question": "Combien de jours dans une semaine ?",
-      "option": ["5", "6", "7", "8"],
-      "correct_answer": "7"
-    },
-    {
-      "question": "Combien de continents y a-t-il sur Terre ?",
-      "option": ["5", "6", "7", "8"],
-      "correct_answer": "7"
-    }
-  ],
-  "géographie": [
-    {
-      "question": "Quelle est la capitale de la France ?",
-      "option": ["Paris", "Lyon", "Marseille", "Nice"],
-      "correct_answer": "Paris"
-    },
-    {
-      "question": "Quelle est la plus grande mer du monde ?",
-      "option": ["Méditerranée", "Caraïbes", "Philippine", "Corail"],
-      "correct_answer": "Philippine"
-    },
-    {
-      "question": "Quel pays a la plus grande superficie ?",
-      "option": ["Canada", "Russie", "Chine", "États-Unis"],
-      "correct_answer": "Russie"
-    }
-  ],
-  "science": [
-    {
-      "question": "Quel est l’élément chimique de symbole O ?",
-      "option": ["Oxygène", "Or", "Osmium", "Oxalate"],
-      "correct_answer": "Oxygène"
-    },
-    {
-      "question": "Quelle planète est la plus proche du Soleil ?",
-      "option": ["Mercure", "Vénus", "Mars", "Jupiter"],
-      "correct_answer": "Mercure"
-    },
-    {
-      "question": "Quelle est la vitesse de la lumière approximative ?",
-      "option": ["300 000 km/s", "150 000 km/s", "1 000 km/s", "30 000 km/s"],
-      "correct_answer": "300 000 km/s"
-    }
-  ],
-  "histoire": [
-    {
-      "question": "Qui a découvert l’Amérique en 1492 ?",
-      "option": ["Christophe Colomb", "Vasco de Gama", "Marco Polo", "Magellan"],
-      "correct_answer": "Christophe Colomb"
-    },
-    {
-      "question": "En quelle année la Révolution française a-t-elle commencé ?",
-      "option": ["1789", "1776", "1804", "1799"],
-      "correct_answer": "1789"
-    },
-    {
-      "question": "Qui était le premier président des États-Unis ?",
-      "option": ["George Washington", "Abraham Lincoln", "Thomas Jefferson", "John Adams"],
-      "correct_answer": "George Washington"
-    }
-  ],
-  "personnalisé": [
-    {
-      "question": "Ta propre question ici",
-      "option": ["Option1", "Option2", "Option3", "Option4"],
-      "correct_answer": "Option1"
-    }
-  ]
+    "général": [
+        {
+            "question": "Quelle est la couleur du ciel par temps clair ?",
+            "option": ["Bleu", "Vert", "Rouge", "Jaune"],
+            "correct_answer": "Bleu"
+        },
+        {
+            "question": "Combien de jours dans une semaine ?",
+            "option": ["5", "6", "7", "8"],
+            "correct_answer": "7"
+        },
+        {
+            "question": "Combien de continents y a-t-il sur Terre ?",
+            "option": ["5", "6", "7", "8"],
+            "correct_answer": "7"
+        },
+        {
+            "question": "Quel est le plus grand océan du monde ?",
+            "option": ["Atlantique", "Pacifique", "Indien", "Arctique"],
+            "correct_answer": "Pacifique"
+        },
+        {
+            "question": "Combien de cordes a une guitare classique ?",
+            "option": ["5", "6", "7", "8"],
+            "correct_answer": "6"
+        },
+        {
+            "question": "Quel est le plus haut sommet du monde ?",
+            "option": ["K2", "Everest", "Kangchenjunga", "Lhotse"],
+            "correct_answer": "Everest"
+        },
+        {
+            "question": "Combien de joueurs y a-t-il dans une équipe de football ?",
+            "option": ["9", "10", "11", "12"],
+            "correct_answer": "11"
+        },
+        {
+            "question": "Quel est le plus grand désert du monde ?",
+            "option": ["Sahara", "Kalahari", "Gobi", "Arabie"],
+            "correct_answer": "Sahara"
+        },
+        {
+            "question": "En quel année l'homme a-t-il marché sur la lune ?",
+            "option": ["1965", "1967", "1969", "1971"],
+            "correct_answer": "1969"
+        },
+        {
+            "question": "Quel est le plus grand mammifère du monde ?",
+            "option": ["Éléphant", "Baleine bleue", "Girafe", "Rhinocéros"],
+            "correct_answer": "Baleine bleue"
+        }
+    ],
+    "géographie": [
+        {
+            "question": "Quelle est la capitale de la France ?",
+            "option": ["Paris", "Lyon", "Marseille", "Nice"],
+            "correct_answer": "Paris"
+        },
+        {
+            "question": "Quelle est la plus grande mer du monde ?",
+            "option": ["Méditerranée", "Caraïbes", "Philippine", "Corail"],
+            "correct_answer": "Philippine"
+        },
+        {
+            "question": "Quel pays a la plus grande superficie ?",
+            "option": ["Canada", "Russie", "Chine", "États-Unis"],
+            "correct_answer": "Russie"
+        },
+        {
+            "question": "Quelle est la capitale de l'Espagne ?",
+            "option": ["Barcelone", "Madrid", "Séville", "Valence"],
+            "correct_answer": "Madrid"
+        },
+        {
+            "question": "Quel fleuve traverse Paris ?",
+            "option": ["Loire", "Seine", "Rhône", "Garonne"],
+            "correct_answer": "Seine"
+        },
+        {
+            "question": "Quel est le plus petit pays du monde ?",
+            "option": ["Monaco", "Vatican", "Liechtenstein", "Andorre"],
+            "correct_answer": "Vatican"
+        },
+        {
+            "question": "Quelle est la capitale de l'Allemagne ?",
+            "option": ["Munich", "Berlin", "Hambourg", "Cologne"],
+            "correct_answer": "Berlin"
+        },
+        {
+            "question": "Quel continent est aussi un pays ?",
+            "option": ["Europe", "Afrique", "Asie", "Australie"],
+            "correct_answer": "Australie"
+        },
+        {
+            "question": "Quelle est la capitale de l'Italie ?",
+            "option": ["Milan", "Rome", "Naples", "Venise"],
+            "correct_answer": "Rome"
+        },
+        {
+            "question": "Quel pays est le plus peuplé du monde ?",
+            "option": ["Inde", "Chine", "États-Unis", "Indonésie"],
+            "correct_answer": "Chine"
+        }
+    ],
+    "science": [
+        {
+            "question": "Quel est l'élément chimique de symbole O ?",
+            "option": ["Oxygène", "Or", "Osmium", "Oxalate"],
+            "correct_answer": "Oxygène"
+        },
+        {
+            "question": "Quelle planète est la plus proche du Soleil ?",
+            "option": ["Mercure", "Vénus", "Mars", "Jupiter"],
+            "correct_answer": "Mercure"
+        },
+        {
+            "question": "Quelle est la vitesse de la lumière approximative ?",
+            "option": ["300 000 km/s", "150 000 km/s", "1 000 km/s", "30 000 km/s"],
+            "correct_answer": "300 000 km/s"
+        },
+        {
+            "question": "Combien de os a le corps humain ?",
+            "option": ["186", "206", "226", "246"],
+            "correct_answer": "206"
+        },
+        {
+            "question": "Quel gaz respirons-nous principalement ?",
+            "option": ["CO2", "O2", "N2", "H2"],
+            "correct_answer": "O2"
+        },
+        {
+            "question": "Quel est le plus grand organe du corps humain ?",
+            "option": ["Cœur", "Cerveau", "Peau", "Foie"],
+            "correct_answer": "Peau"
+        },
+        {
+            "question": "Quelle est la température du Soleil en Kelvin ?",
+            "option": ["5778 K", "6778 K", "7778 K", "8778 K"],
+            "correct_answer": "5778 K"
+        },
+        {
+            "question": "Quel élément est le plus abondant dans l'univers ?",
+            "option": ["Hélium", "Hydrogène", "Oxygène", "Carbone"],
+            "correct_answer": "Hydrogène"
+        },
+        {
+            "question": "Combien de poumons a un humain ?",
+            "option": ["1", "2", "3", "4"],
+            "correct_answer": "2"
+        },
+        {
+            "question": "Quel scientifique a découvert la pénicilline ?",
+            "option": ["Marie Curie", "Alexander Fleming", "Louis Pasteur", "Albert Einstein"],
+            "correct_answer": "Alexander Fleming"
+        }
+    ],
+    "histoire": [
+        {
+            "question": "Qui a découvert l'Amérique en 1492 ?",
+            "option": ["Christophe Colomb", "Vasco de Gama", "Marco Polo", "Magellan"],
+            "correct_answer": "Christophe Colomb"
+        },
+        {
+            "question": "En quelle année la Révolution française a-t-elle commencé ?",
+            "option": ["1789", "1776", "1804", "1799"],
+            "correct_answer": "1789"
+        },
+        {
+            "question": "Qui était le premier président des États-Unis ?",
+            "option": ["George Washington", "Abraham Lincoln", "Thomas Jefferson", "John Adams"],
+            "correct_answer": "George Washington"
+        },
+        {
+            "question": "En quelle année la Seconde Guerre mondiale a-t-elle commencé ?",
+            "option": ["1937", "1939", "1941", "1943"],
+            "correct_answer": "1939"
+        },
+        {
+            "question": "Qui était le fondateur de l'Empire romain ?",
+            "option": ["Jules César", "Auguste", "Néron", "Hadrien"],
+            "correct_answer": "Auguste"
+        },
+        {
+            "question": "En quelle année l'URSS s'est-elle effondrée ?",
+            "option": ["1989", "1990", "1991", "1992"],
+            "correct_answer": "1991"
+        },
+        {
+            "question": "Qui a écrit la Déclaration d'indépendance américaine ?",
+            "option": ["Benjamin Franklin", "Thomas Jefferson", "George Washington", "John Hancock"],
+            "correct_answer": "Thomas Jefferson"
+        },
+        {
+            "question": "En quel siècle s'est déroulée la Renaissance ?",
+            "option": ["13e siècle", "14e-16e siècle", "17e siècle", "18e siècle"],
+            "correct_answer": "14e-16e siècle"
+        },
+        {
+            "question": "Qui a été le premier empereur de France ?",
+            "option": ["Louis XIV", "Napoléon Bonaparte", "Henri IV", "Louis XVI"],
+            "correct_answer": "Napoléon Bonaparte"
+        },
+        {
+            "question": "En quelle année la Bastille a-t-elle été prise ?",
+            "option": ["1787", "1788", "1789", "1790"],
+            "correct_answer": "1789"
+        }
+    ],
+    "mathématiques": [
+        {
+            "question": "Quel est le résultat de 15 + 27 ?",
+            "option": ["40", "42", "44", "46"],
+            "correct_answer": "42"
+        },
+        {
+            "question": "Quel est le résultat de 12 × 8 ?",
+            "option": ["92", "94", "96", "98"],
+            "correct_answer": "96"
+        },
+        {
+            "question": "Quel est le résultat de 100 ÷ 5 ?",
+            "option": ["18", "20", "22", "24"],
+            "correct_answer": "20"
+        },
+        {
+            "question": "Quel est le carré de 7 ?",
+            "option": ["47", "49", "51", "53"],
+            "correct_answer": "49"
+        },
+        {
+            "question": "Quel est le résultat de 2³ ?",
+            "option": ["6", "8", "10", "12"],
+            "correct_answer": "8"
+        },
+        {
+            "question": "Quel est le résultat de √64 ?",
+            "option": ["6", "7", "8", "9"],
+            "correct_answer": "8"
+        },
+        {
+            "question": "Quel est le résultat de 50 - 23 ?",
+            "option": ["25", "27", "29", "31"],
+            "correct_answer": "27"
+        },
+        {
+            "question": "Quel nombre est divisible par 3 et 5 ?",
+            "option": ["10", "15", "20", "25"],
+            "correct_answer": "15"
+        },
+        {
+            "question": "Quel est le périmètre d'un carré de côté 5 ?",
+            "option": ["15", "20", "25", "30"],
+            "correct_answer": "20"
+        },
+        {
+            "question": "Quel est le résultat de 9 × 9 ?",
+            "option": ["79", "81", "83", "85"],
+            "correct_answer": "81"
+        }
+    ],
+    "littérature": [
+        {
+            "question": "Qui a écrit 'Les Misérables' ?",
+            "option": ["Alexandre Dumas", "Victor Hugo", "Balzac", "Stendhal"],
+            "correct_answer": "Victor Hugo"
+        },
+        {
+            "question": "Qui a écrit 'Roméo et Juliette' ?",
+            "option": ["Christopher Marlowe", "William Shakespeare", "Ben Jonson", "John Webster"],
+            "correct_answer": "William Shakespeare"
+        },
+        {
+            "question": "Quel auteur a écrit 'Crime et Châtiment' ?",
+            "option": ["Tolstoï", "Dostoïevski", "Pouchkine", "Gogol"],
+            "correct_answer": "Dostoïevski"
+        },
+        {
+            "question": "Qui a écrit 'Le Seigneur des Anneaux' ?",
+            "option": ["J.R.R. Tolkien", "C.S. Lewis", "George R.R. Martin", "Patrick Rothfuss"],
+            "correct_answer": "J.R.R. Tolkien"
+        },
+        {
+            "question": "Quel écrivain a écrit '1984' ?",
+            "option": ["Aldous Huxley", "George Orwell", "Ray Bradbury", "Isaac Asimov"],
+            "correct_answer": "George Orwell"
+        },
+        {
+            "question": "Qui a écrit 'Jane Eyre' ?",
+            "option": ["Jane Austen", "Charlotte Brontë", "Emily Dickinson", "Louisa May Alcott"],
+            "correct_answer": "Charlotte Brontë"
+        },
+        {
+            "question": "Quel auteur a écrit 'Orgueill et Préjugés' ?",
+            "option": ["Charlotte Brontë", "Jane Austen", "Emily Brontë", "Elizabeth Gaskell"],
+            "correct_answer": "Jane Austen"
+        },
+        {
+            "question": "Qui a écrit 'L'Odyssée' ?",
+            "option": ["Hésiode", "Homère", "Virgile", "Ovide"],
+            "correct_answer": "Homère"
+        },
+        {
+            "question": "Quel poète a écrit 'Les Fleurs du mal' ?",
+            "option": ["Arthur Rimbaud", "Charles Baudelaire", "Paul Verlaine", "Stéphane Mallarmé"],
+            "correct_answer": "Charles Baudelaire"
+        },
+        {
+            "question": "Qui a écrit 'Frankenstein' ?",
+            "option": ["Mary Shelley", "Bram Stoker", "Edgar Allan Poe", "H.G. Wells"],
+            "correct_answer": "Mary Shelley"
+        }
+    ],
+    "informatique": [
+        {
+            "question": "En quel année le langage Python a-t-il été créé ?",
+            "option": ["1989", "1990", "1991", "1992"],
+            "correct_answer": "1991"
+        },
+        {
+            "question": "Quel est le fondateur de Microsoft ?",
+            "option": ["Steve Jobs", "Bill Gates", "Elon Musk", "Larry Page"],
+            "correct_answer": "Bill Gates"
+        },
+        {
+            "question": "Combien d'octets dans un mégabyte ?",
+            "option": ["1000", "10000", "100000", "1000000"],
+            "correct_answer": "1000000"
+        },
+        {
+            "question": "Quel langage est le plus utilisé pour le web ?",
+            "option": ["Java", "Python", "JavaScript", "C++"],
+            "correct_answer": "JavaScript"
+        },
+        {
+            "question": "Quel est le fondateur de Linux ?",
+            "option": ["Richard Stallman", "Linus Torvalds", "Dennis Ritchie", "Ken Thompson"],
+            "correct_answer": "Linus Torvalds"
+        },
+        {
+            "question": "Qu'est-ce que HTML ?",
+            "option": ["Un langage de programmation", "Un langage de balisage", "Une base de données", "Un système d'exploitation"],
+            "correct_answer": "Un langage de balisage"
+        },
+        {
+            "question": "Combien de bits dans un octet ?",
+            "option": ["4", "8", "16", "32"],
+            "correct_answer": "8"
+        },
+        {
+            "question": "Qui a inventé le World Wide Web ?",
+            "option": ["Tim Berners-Lee", "Vint Cerf", "Bob Kahn", "Jon Postel"],
+            "correct_answer": "Tim Berners-Lee"
+        },
+        {
+            "question": "Quel est le système d'exploitation créé par Apple ?",
+            "option": ["Windows", "Linux", "macOS", "Android"],
+            "correct_answer": "macOS"
+        },
+        {
+            "question": "Quel est le navigateur le plus utilisé ?",
+            "option": ["Firefox", "Safari", "Chrome", "Edge"],
+            "correct_answer": "Chrome"
+        }
+    ],
+    "personnalisé": []
 }
